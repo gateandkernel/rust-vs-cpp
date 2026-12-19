@@ -1,0 +1,8 @@
+#include <cstdint>
+
+volatile std::uint32_t* reg =
+    reinterpret_cast<volatile std::uint32_t*>(
+        0x40020000
+    );
+
+*reg = 1;
